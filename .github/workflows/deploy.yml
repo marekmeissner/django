@@ -34,7 +34,3 @@ jobs:
       - name: Push Docker image
         run: |
           docker push ghcr.io/${{ github.repository }}:latest
-
-      - name: Deploy
-        run: |
-          echo "Tutaj dodaj komendy wdrożeniowe na serwer."
